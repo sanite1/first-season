@@ -16,7 +16,7 @@ export default function Header() {
   const close = () => setOpen(false)
 
   return (
-    <nav className="fixed inset-x-0 top-0 z-50 border-b border-navy-800/10 bg-cream-50/95 shadow-[0_2px_18px_rgba(20,33,58,0.06)] backdrop-blur-md">
+    <nav className="fixed inset-x-0 top-0 z-50 border-b border-navy-800/10 bg-white shadow-[0_2px_18px_rgba(20,33,58,0.06)]">
       <div className="mx-auto flex max-w-[1240px] items-center justify-between gap-5 px-6 py-3">
         <Link to="/" onClick={close} className="flex items-center gap-2.5 text-navy-800">
           <img
@@ -64,7 +64,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="flex flex-col bg-cream-50 px-6 pb-4 min-[881px]:hidden">
+        <div className="flex flex-col bg-white px-6 pb-4 min-[881px]:hidden">
           {navItems.map((item) => (
             <Link
               key={item.label}
