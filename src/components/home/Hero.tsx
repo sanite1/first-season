@@ -28,7 +28,7 @@ export default function Hero() {
       />
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(12,21,38,0.65)_0%,rgba(12,21,38,0.45)_45%,rgba(12,21,38,0.9)_100%)]" />
 
-      <div className="relative mx-auto w-full max-w-[1240px] px-6 pb-14 text-white">
+      <div className="relative mx-auto w-full max-w-[1240px] px-6 pt-28 pb-14 text-white">
         <div className="animate-rise">
           <div className="mb-5 flex items-center gap-3">
             <span className="h-px w-11 bg-gold-500" />
@@ -45,7 +45,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="animate-rise-late mt-9 grid grid-cols-2 items-end gap-3.5 rounded-md bg-cream-50/95 p-4 shadow-[0_30px_60px_rgba(0,0,0,0.35)] sm:flex sm:flex-wrap">
+        <div className="animate-rise-late mt-12 grid grid-cols-2 items-end gap-3.5 rounded-md bg-cream-50/95 p-4 shadow-[0_30px_60px_rgba(0,0,0,0.35)] sm:mt-9 sm:flex sm:flex-wrap">
           <DateRangePicker
             checkIn={draft.checkIn}
             checkOut={draft.checkOut}
